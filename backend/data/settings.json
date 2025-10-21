@@ -1,0 +1,199 @@
+{
+  "companyName": "Bathroom Pod Production",
+  "workStartTime": "06:00",
+  "workEndTime": "14:30",
+  "workingDaysPerWeek": 5,
+  "autoAdvancePods": true,
+  "emailNotifications": true,
+  "taskTemplates": [
+    {
+      "sequence": 1,
+      "name": "Electrical Penetrations",
+      "assignee": "Andrew/Enrique",
+      "estimatedMinutes": 1440,
+      "daysFromCompletion": 26
+    },
+    {
+      "sequence": 2,
+      "name": "Cut Drywall",
+      "assignee": "Jason/Ivan",
+      "estimatedMinutes": 90,
+      "daysFromCompletion": 25
+    },
+    {
+      "sequence": 3,
+      "name": "Tile Work",
+      "assignee": "Anthony",
+      "estimatedMinutes": 120,
+      "daysFromCompletion": 24
+    },
+    {
+      "sequence": 4,
+      "name": "Tile Work & Mortar Dry",
+      "assignee": "Anthony",
+      "estimatedMinutes": 120,
+      "daysFromCompletion": 23
+    },
+    {
+      "sequence": 5,
+      "name": "Waterproof & Assembly",
+      "assignee": "Andrew",
+      "estimatedMinutes": 60,
+      "daysFromCompletion": 22
+    },
+    {
+      "sequence": 6,
+      "name": "Set Wall",
+      "assignee": "Jason/Ivan",
+      "estimatedMinutes": 360,
+      "daysFromCompletion": 21
+    },
+    {
+      "sequence": 7,
+      "name": "Set Vanity",
+      "assignee": "Jason/Ivan",
+      "estimatedMinutes": 240,
+      "daysFromCompletion": 20
+    },
+    {
+      "sequence": 8,
+      "name": "Plumbing Rough-In",
+      "assignee": "Jason/Ivan",
+      "estimatedMinutes": 60,
+      "daysFromCompletion": 19
+    },
+    {
+      "sequence": 9,
+      "name": "Waterproof Assembly",
+      "assignee": "Andrew",
+      "estimatedMinutes": 120,
+      "daysFromCompletion": 18
+    },
+    {
+      "sequence": 10,
+      "name": "Shower Trim",
+      "assignee": "Jason/Ivan",
+      "estimatedMinutes": 60,
+      "daysFromCompletion": 17
+    },
+    {
+      "sequence": 11,
+      "name": "Electrical Rough",
+      "assignee": "Electrician",
+      "estimatedMinutes": 120,
+      "daysFromCompletion": 16
+    },
+    {
+      "sequence": 12,
+      "name": "Plumbing Penetrations QC",
+      "assignee": "Loren",
+      "estimatedMinutes": 30,
+      "daysFromCompletion": 15
+    },
+    {
+      "sequence": 13,
+      "name": "Caulk Mech 1",
+      "assignee": "Zach",
+      "estimatedMinutes": 30,
+      "daysFromCompletion": 14
+    },
+    {
+      "sequence": 14,
+      "name": "Paint Coats",
+      "assignee": "Everardo/Lisandro",
+      "estimatedMinutes": 30,
+      "daysFromCompletion": 13
+    },
+    {
+      "sequence": 15,
+      "name": "Primer Coat",
+      "assignee": "Everardo",
+      "estimatedMinutes": 90,
+      "daysFromCompletion": 12
+    },
+    {
+      "sequence": 16,
+      "name": "Plumbing Trim",
+      "assignee": "Jason/Ivan",
+      "estimatedMinutes": 120,
+      "daysFromCompletion": 11
+    },
+    {
+      "sequence": 17,
+      "name": "Insulation",
+      "assignee": "Insulation",
+      "estimatedMinutes": 90,
+      "daysFromCompletion": 10
+    },
+    {
+      "sequence": 18,
+      "name": "Primer Coat 2",
+      "assignee": "Everardo",
+      "estimatedMinutes": 90,
+      "daysFromCompletion": 9
+    },
+    {
+      "sequence": 19,
+      "name": "Plumbing Penetration Test",
+      "assignee": "Loren",
+      "estimatedMinutes": 30,
+      "daysFromCompletion": 8
+    },
+    {
+      "sequence": 20,
+      "name": "Set Door",
+      "assignee": "Jason/Ivan",
+      "estimatedMinutes": 90,
+      "daysFromCompletion": 7
+    },
+    {
+      "sequence": 21,
+      "name": "Electrical Paint",
+      "assignee": "Electrician/Painter",
+      "estimatedMinutes": 30,
+      "daysFromCompletion": 6
+    },
+    {
+      "sequence": 22,
+      "name": "Set Toilet",
+      "assignee": "Jason/Ivan",
+      "estimatedMinutes": 30,
+      "daysFromCompletion": 5
+    },
+    {
+      "sequence": 23,
+      "name": "Caulk Mech 2",
+      "assignee": "Zach",
+      "estimatedMinutes": 30,
+      "daysFromCompletion": 4
+    },
+    {
+      "sequence": 24,
+      "name": "Final Paint",
+      "assignee": "Everardo",
+      "estimatedMinutes": 90,
+      "daysFromCompletion": 3
+    },
+    {
+      "sequence": 25,
+      "name": "Final QC",
+      "assignee": "Loren",
+      "estimatedMinutes": 60,
+      "daysFromCompletion": 2
+    },
+    {
+      "sequence": 26,
+      "name": "Final Touches",
+      "assignee": "Jason/Ivan",
+      "estimatedMinutes": 60,
+      "daysFromCompletion": 1
+    },
+    {
+      "sequence": 27,
+      "name": "Pre-Inspection Review",
+      "assignee": "Loren",
+      "estimatedMinutes": 30,
+      "daysFromCompletion": 0
+    }
+  ]
+}
